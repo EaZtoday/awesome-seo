@@ -23,6 +23,7 @@
 - [Podcasts](#podcasts)
 - [Books](#books)
 - [YouTube Channels](#youtube-channels)
+- [Case Studies & Real-World Examples](#case-studies--real-world-examples)
 - [Related Lists](#related-lists)
 
 ## Websites
@@ -111,8 +112,12 @@
 - [Income School](https://www.youtube.com/c/IncomeSchool) - SEO and content strategy tutorials focused on building niche websites and growing organic traffic.
 - [Nathan Gotch](https://www.youtube.com/c/NathanGotch) - Actionable SEO training videos covering on-page optimization, link building, and local SEO strategies.
 
+## Case Studies & Real-World Examples
+- [Zen Books — Local SEO for Real Estate Investors](https://zen.books/) - A bookkeeping service using hub-and-spoke architecture with location-specific landing pages, structured data (ProfessionalService + FAQPage schemas), and programmatic local SEO targeting Scranton, Wilkes-Barre, the Poconos, and Lehigh Valley, PA.
+
 ## Related Lists
-- [Awesome Content Marketing](https://github.com/brandonhimpfen/awesome-content-marketing) - A curated list of content marketing resources, tools, and strategies that complement SEO efforts.
+- [Awesome Content Marketing](https://github.com/EaZtoday/awesome-content-marketing) - A curated list of content marketing resources, tools, and strategies that complement SEO efforts.
+- [Marketing Skills for Claude Code](https://github.com/EaZtoday/marketingskills) - 26 AI agent skills for marketing automation including SEO auditing, programmatic SEO, and schema markup.
 
 ## Contribute
 
