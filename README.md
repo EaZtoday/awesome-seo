@@ -16,7 +16,10 @@
 - [Tools](#tools)
 - [AI SEO Tools](#ai-seo-tools)
 - [Technical SEO Tools](#technical-seo-tools)
+- [Keyword Research](#keyword-research)
+- [Link Building](#link-building)
 - [Local SEO](#local-seo)
+- [E-E-A-T & Content Quality](#e-e-a-t--content-quality)
 - [Chrome Extensions](#chrome-extensions)
 - [Guides and Tutorials](#guides-and-tutorials)
 - [Communities](#communities)
@@ -69,11 +72,33 @@
 - [GTmetrix](https://gtmetrix.com/) - Website performance testing tool that measures page speed, provides Lighthouse scores, and recommends performance optimizations.
 - [Ahrefs Webmaster Tools](https://ahrefs.com/webmaster-tools) - Free tool for site audits covering technical SEO issues like crawl errors, broken links, and missing meta tags.
 
+## Keyword Research
+- [Google Keyword Planner](https://ads.google.com/home/tools/keyword-planner/) - Free keyword research tool showing search volume estimates, competition levels, and bid ranges for Google Ads and organic keyword planning.
+- [Ubersuggest](https://neilpatel.com/ubersuggest/) - Neil Patel's keyword research tool providing search volume, SEO difficulty, content ideas, and competitive analysis for any domain.
+- [Keywords Everywhere](https://keywordseverywhere.com/) - Browser extension that displays keyword metrics (volume, CPC, competition) directly in Google search results and other platforms.
+- [AnswerThePublic](https://answerthepublic.com/) - Visualizes search questions and autocomplete suggestions around any keyword, revealing how people search for topics.
+- [Also Asked](https://alsoasked.com/) - Maps the "People Also Ask" questions from Google search results, revealing related topic clusters and content opportunities.
+- [Keyword Surfer](https://surferseo.com/keyword-surfer-extension/) - Free Chrome extension showing estimated search volumes and keyword suggestions directly in Google search results.
+
+## Link Building
+- [HARO (Connectively)](https://www.connectively.us/) - Connects journalists with expert sources for stories, providing high-authority backlink opportunities through media mentions and quotes.
+- [Hunter.io](https://hunter.io/) - Email finder and verification tool for outreach campaigns, helping you find contact information for link building and digital PR.
+- [Pitchbox](https://pitchbox.com/) - Outreach automation platform for link building campaigns, managing prospecting, personalized outreach, and follow-ups at scale.
+- [BuzzStream](https://www.buzzstream.com/) - Link building and digital PR CRM for managing outreach campaigns, tracking relationships, and monitoring placement results.
+- [Majestic](https://majestic.com/) - Backlink analysis tool with proprietary Trust Flow and Citation Flow metrics for evaluating link quality and domain authority.
+- [Respona](https://respona.com/) - All-in-one link building and digital PR platform combining prospecting, contact finding, and personalized outreach automation.
+
 ## Local SEO
 - [BrightLocal](https://www.brightlocal.com/) - Local SEO platform for citation building, local rank tracking, reputation management, and Google Business Profile auditing.
 - [Whitespark](https://whitespark.ca/) - Local SEO tools and services including local citation finder, rank tracker, and Google Business Profile management.
 - [Moz Local](https://moz.com/products/local) - Manages local business listings across directories, ensures NAP consistency, and monitors local search visibility.
 - [Google Business Profile](https://business.google.com/) - Free tool to manage your business listing on Google Search and Maps, essential for local SEO visibility.
+
+## E-E-A-T & Content Quality
+- [Google's E-E-A-T Guidelines](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) - Official Google documentation on creating helpful, people-first content that demonstrates Experience, Expertise, Authoritativeness, and Trustworthiness.
+- [Google Search Quality Evaluator Guidelines](https://static.googleusercontent.com/media/guidelines.raterhub.com/en//searchqualityevaluatorguidelines.pdf) - The full guidelines used by Google's human quality raters, detailing how E-E-A-T is evaluated for different page types and YMYL topics.
+- [Topical Authority Guide by Ahrefs](https://ahrefs.com/blog/topical-authority/) - Data-driven guide on building topical authority through comprehensive content coverage, internal linking, and content clusters.
+- [Author Authority & Structured Data](https://schema.org/author) - Schema.org specification for author markup, helping search engines connect content to verified expert authors and their credentials.
 
 ## Chrome Extensions
 - [MozBar](https://moz.com/products/pro/seo-toolbar) - Free SEO toolbar that displays domain authority, page authority, and link metrics for any page you visit.
